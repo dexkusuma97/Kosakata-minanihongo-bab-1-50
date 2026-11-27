@@ -1,0 +1,1 @@
+# Kosakata-minanihongo-bab-1-50
